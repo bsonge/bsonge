@@ -2,6 +2,8 @@
 
 Web development is a never ending journey.
 
+In the upcoming months I will be working on a few projects to expand my .NET full-stack skills.  Stay tuned!
+
 <!--
 **bsonge/bsonge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
